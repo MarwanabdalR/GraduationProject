@@ -1,8 +1,41 @@
-# React + Vite
+# E-Prova UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The web frontend for E-Prova, a fashion e-commerce platform with AI virtual try-on. Built with React 19 and Vite.
 
-Currently, two official plugins are available:
+**Live demo:** https://e-prova-ten.vercel.app/e-prova/home
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
+
+- Browse products, brands, and new arrivals with search
+- AI virtual try-on: upload a photo of yourself and preview how a product looks on you
+- Cart and wishlist
+- Checkout with Stripe
+- Authentication and order history
+- Admin pages for catalog management
+
+## Tech stack
+
+- React 19 + Vite 6 (JavaScript)
+- Tailwind CSS 3 + Material UI 6 + Flowbite
+- TanStack Query + Axios for data fetching
+- Formik + Yup for forms and validation
+- Framer Motion, Swiper, react-hot-toast
+- Stripe (`@stripe/react-stripe-js`) for payments
+
+## Getting started
+
+```bash
+npm install
+npm run dev
+```
+
+The app expects the E-Prova backend API at `https://e-prova.vercel.app` (see `src/Pages` for the endpoint usage).
+
+## Scripts
+
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Start the dev server with HMR |
+| `npm run build` | Production build |
+| `npm run preview` | Preview the production build |
+| `npm run lint` | Run ESLint |
